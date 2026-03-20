@@ -19,8 +19,8 @@ Core capabilities:
 ### 0) Clone repository
 ```bash
 # Replace with your repo URL (or just `cd` if you've already cloned)
-git clone https://github.com/lucwr/Italy_tenders.git
-cd Italy_tenders/tender
+git clone https://github.com/lucwr/tenders.git
+cd tenders/tender
 ```
 
 ### Prerequisites
